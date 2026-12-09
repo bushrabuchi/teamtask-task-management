@@ -79,4 +79,4 @@ export const darkColors = {
   transparent: "transparent",
 } as const;
 
-export type AppColors = typeof lightColors;
+export type AppColors = typeof lightColors | typeof darkColors;

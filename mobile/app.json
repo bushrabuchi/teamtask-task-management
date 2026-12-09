@@ -10,8 +10,6 @@
     "ios": {
       "icon": "./assets/expo.icon"
     },
-
-    "entryPoint": "expo-router/entry",
     "web": {
       "bundler": "metro",
       "output": "single",
@@ -35,7 +33,9 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-secure-store",
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,

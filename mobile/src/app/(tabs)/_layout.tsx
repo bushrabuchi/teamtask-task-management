@@ -41,7 +41,7 @@ export default function TabLayout() {
             <Ionicons
               name={focused ? "home" : "home-outline"}
               size={size}
-              color={color}
+              color={String(color)}
             />
           ),
         }}
@@ -55,7 +55,7 @@ export default function TabLayout() {
             <Ionicons
               name={focused ? "search" : "search-outline"}
               size={size}
-              color={color}
+              color={String(color)}
             />
           ),
         }}
@@ -69,7 +69,7 @@ export default function TabLayout() {
             <Ionicons
               name={focused ? "calendar" : "calendar-outline"}
               size={size}
-              color={color}
+              color={String(color)}
             />
           ),
         }}
@@ -83,7 +83,7 @@ export default function TabLayout() {
             <Ionicons
               name={focused ? "notifications" : "notifications-outline"}
               size={size}
-              color={color}
+              color={String(color)}
             />
           ),
         }}
@@ -97,7 +97,7 @@ export default function TabLayout() {
             <Ionicons
               name={focused ? "person" : "person-outline"}
               size={size}
-              color={color}
+              color={String(color)}
             />
           ),
         }}
